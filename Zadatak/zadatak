@@ -1,0 +1,22 @@
+ Kreirajte datoteku 
+calculator.py
+ koja će sadržavati četiri funkcije:
+- add(a, b) – sabira dva broja.
+- subtract(a, b) – oduzima dva broja.
+- multiply(a, b) – množi dva broja.
+- divide(a, b) – dijeli dva broja (provjeriti da djelilac nije nula).
+2. Kreirajte datoteku 
+main.py
+ u istom folderu.
+
+Unutar ove datoteke potrebno je uvesti modul calculator koristeći alias calc, omogućiti korisniku da unese dva broja i pozvati sve četiri funkcije iz modula.
+
+Očekivani rezultat:
+Unesite prvi broj: 20
+Unesite drugi broj: 5
+
+Sabiranje: 25
+Oduzimanje: 15
+Množenje: 100
+Dijeljenje: 4.0 
+
